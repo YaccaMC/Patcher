@@ -1,0 +1,7 @@
+.gradle/
+build/
+.idea/
+
+test_executor/
+test_executor_local/
+patches/
