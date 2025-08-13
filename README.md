@@ -1,0 +1,3 @@
+# Patcher
+
+这是一个基于JGit编写的工具包，旨在为了通过Builder和Lambda这些语法特性方便生成和应用patch文件.
